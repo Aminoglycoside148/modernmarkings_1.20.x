@@ -14,3 +14,10 @@ https://github.com/jurrejelle/ModernMarkings/tree/master or
 https://github.com/GTNewHorizons/ModernMarkings
 
 the 1.7.10 version is being maintained by the GTNH developer team, and may contain content not currently in this version.
+
+1.21.1 port ->
+https://github.com/Aminoglycoside148/modernmarkings_1.21.x
+
+26.1.2 port ->
+https://github.com/Aminoglycoside148/26.1.2_ags_modernmarkings
+
